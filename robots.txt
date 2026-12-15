@@ -1,0 +1,9 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /storage/protected/
+Disallow: /api.php
+Disallow: /cart.php
+Disallow: /dashboard.php
+Disallow: /take-exam.php
+
+Sitemap: /sitemap.xml

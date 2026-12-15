@@ -1,0 +1,7 @@
+EduVerse Academy - Java Core Starter Workbook (Free Sample)
+===========================================================
+Topics Covered:
+1. JVM, JRE & JDK Architecture
+2. Primitive Data Types & Type Casting
+3. OOP Pillars: Encapsulation, Inheritance, Polymorphism, Abstraction
+4. 20 Practice Questions & Mini Coding Exercises

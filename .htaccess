@@ -1,0 +1,23 @@
+# EduVerse Blog & Learning Platform - Apache / LiteSpeed (.htaccess)
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Force HTTPS on production (uncomment after SSL is active on Hostinger)
+    # RewriteCond %{HTTPS} off
+    # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+    # Dynamic SEO endpoints
+    RewriteRule ^sitemap\.xml$ sitemap.xml.php [L,QSA]
+    RewriteRule ^ads\.txt$ ads.txt.php [L,QSA]
+
+    # Clean URLs for Subjects & Posts
+    RewriteRule ^subject/([a-zA-Z0-9_-]+)/?$ subject.php?slug=$1 [L,QSA]
+    RewriteRule ^post/([a-zA-Z0-9_-]+)/?$ post.php?slug=$1 [L,QSA]
+</IfModule>
+
+# Block direct access to sensitive config & SQL files
+<FilesMatch "^(config\.php|config\.local\.php|database\.sql)$">
+    Require all denied
+</FilesMatch>

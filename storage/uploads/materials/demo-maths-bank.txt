@@ -1,0 +1,6 @@
+EduVerse Academy - Applied Engineering Mathematics Solved Question Bank
+=========================================================================
+1. Matrix Multiplication, Transpose & Determinants
+2. Eigenvalues & Eigenvectors for PCA
+3. Partial Derivatives & Chain Rule
+4. Conditional Probability & Bayes Theorem Solved Examples

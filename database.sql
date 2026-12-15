@@ -1,4 +1,4 @@
-﻿-- EduVerse Combined Educational Blog, Study Notes, Exam Series & E-Commerce Platform
+-- EduVerse Combined Educational Blog, Study Notes, Exam Series & E-Commerce Platform
 -- Compatible with MySQL 5.7+ / 8.0+ / MariaDB (Hostinger Standard)
 
 SET NAMES utf8mb4;

@@ -14,7 +14,7 @@ foreach ($cartDrawerItems as $ci) {
             <div>
                 <div class="brand" style="margin-bottom:12px;">
                     <span class="brand-logo">🎓</span>
-                    <span class="brand-title"><?= e(setting('site_name', 'EduVerse Academy')) ?></span>
+                    <span class="brand-title"><?= e(setting('site_name', 'Eruditioner Academy')) ?></span>
                 </div>
                 <p style="color:var(--text-muted);font-size:0.93rem;max-width:340px;">
                     <?= e(setting('site_tagline', 'Structured tutorials, YouTube video lessons, study notes, weekly exam series, and downloadable study materials.')) ?>
@@ -52,7 +52,7 @@ foreach ($cartDrawerItems as $ci) {
         </div>
 
         <div class="footer-bottom">
-            <div>&copy; <?= date('Y') ?> <?= e(setting('site_name', 'EduVerse Academy')) ?>. All rights reserved.</div>
+            <div>&copy; <?= date('Y') ?> <?= e(setting('site_name', 'Eruditioner Academy')) ?>. All rights reserved.</div>
             <div class="visitor-counter" title="Live Website Visitor Counter">
                 <span class="pulse-dot"></span>
                 <span>Total Visitors: <strong data-count="<?= (int)$visitors['total'] ?>"><?= number_format($visitors['total']) ?></strong></span>
@@ -95,7 +95,7 @@ foreach ($cartDrawerItems as $ci) {
                         <strong style="font-size:0.93rem;"><?= e($ci['title']) ?></strong>
                         <div style="font-size:0.84rem;color:var(--primary);font-weight:700;"><?= CURRENCY_SYMBOL . number_format((float)$ci['price'], 2) ?></div>
                     </div>
-                    <button type="button" class="btn btn-outline btn-sm" onclick="eduverseRemoveFromCart(<?= (int)$ci['id'] ?>)">Remove</button>
+                    <button type="button" class="btn btn-outline btn-sm" onclick="eruditionerRemoveFromCart(<?= (int)$ci['id'] ?>)">Remove</button>
                 </div>
             <?php endforeach; ?>
             <div style="margin-top:16px;font-weight:700;display:flex;justify-content:space-between;">

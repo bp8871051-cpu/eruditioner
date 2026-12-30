@@ -1,6 +1,6 @@
 <?php
 /**
- * EduVerse 1-Click Hostinger Web Setup Wizard
+ * Eruditioner Academy 1-Click Hostinger Web Setup Wizard
  * Creates config.local.php, imports database.sql, and sets up your Admin credentials.
  */
 
@@ -18,7 +18,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $dbPass = (string)($_POST['db_pass'] ?? '');
     $adminEmail = strtolower(trim($_POST['admin_email'] ?? ''));
     $adminPass = (string)($_POST['admin_pass'] ?? '');
-    $siteName = trim($_POST['site_name'] ?? 'EduVerse Academy');
+    $siteName = trim($_POST['site_name'] ?? 'Eruditioner Academy');
 
     if ($dbName === '' || $dbUser === '' || !filter_var($adminEmail, FILTER_VALIDATE_EMAIL) || strlen($adminPass) < 6) {
         $error = 'Please enter valid MySQL credentials, Admin Email, and Password (min 6 chars).';
@@ -68,7 +68,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="en" data-theme="aurora">
 <head>
     <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>EduVerse Setup Wizard (Hostinger Installer)</title>
+    <title>Eruditioner Academy Setup Wizard (Hostinger Installer)</title>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body style="padding:36px 20px;">
@@ -94,11 +94,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <form method="post">
                 <div class="form-group">
                     <label class="form-label">Website Name</label>
-                    <input type="text" name="site_name" class="form-control" value="EduVerse Academy" required>
+                    <input type="text" name="site_name" class="form-control" value="Eruditioner Academy" required>
                 </div>
                 <div class="grid grid-2" style="gap:12px;">
                     <div class="form-group"><label class="form-label">MySQL Host (usually localhost)</label><input type="text" name="db_host" class="form-control" value="localhost" required></div>
-                    <div class="form-group"><label class="form-label">MySQL Database Name</label><input type="text" name="db_name" class="form-control" required placeholder="u123456_eduverse"></div>
+                    <div class="form-group"><label class="form-label">MySQL Database Name</label><input type="text" name="db_name" class="form-control" required placeholder="u123456_Eruditioner Academy"></div>
                 </div>
                 <div class="grid grid-2" style="gap:12px;">
                     <div class="form-group"><label class="form-label">MySQL Username</label><input type="text" name="db_user" class="form-control" required placeholder="u123456_admin"></div>

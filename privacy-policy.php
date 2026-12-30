@@ -2,8 +2,8 @@
 require_once __DIR__ . '/includes/helpers.php';
 $pageTitle = 'Privacy Policy';
 require_once __DIR__ . '/includes/header.php';
-$siteName = setting('site_name', 'EduVerse Academy');
-$siteEmail = setting('site_email', 'admin@eduverse-academy.com');
+$siteName = setting('site_name', 'Eruditioner Academy');
+$siteEmail = setting('site_email', 'admin@Eruditioner Academy-academy.com');
 ?>
 <div class="container section" style="max-width:900px;">
     <div class="card" style="padding:32px;" data-reveal>

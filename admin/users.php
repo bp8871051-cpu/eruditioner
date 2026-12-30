@@ -18,7 +18,7 @@ if (isset($_GET['export_excel'])) {
             $r['created_at'],
         ];
     }
-    output_xlsx_download('eduverse-users-' . date('Y-m-d') . '.xlsx', ['ID', 'Name', 'Surname', 'Email ID', 'Mobile Number', 'Role', 'Joined At'], $data);
+    output_xlsx_download('Eruditioner Academy-users-' . date('Y-m-d') . '.xlsx', ['ID', 'Name', 'Surname', 'Email ID', 'Mobile Number', 'Role', 'Joined At'], $data);
 }
 
 require_once __DIR__ . '/_layout.php';

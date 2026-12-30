@@ -11,7 +11,7 @@ function send_platform_email(string $toEmail, string $toName, string $subject, s
     $smtpPort = (int)setting('smtp_port', '587');
     $smtpUser = trim(setting('smtp_user', ''));
     $smtpPass = setting('smtp_pass', '');
-    $fromName = setting('smtp_from_name', setting('site_name', 'EduVerse Academy'));
+    $fromName = setting('smtp_from_name', setting('site_name', 'Eruditioner Academy'));
     $fromEmail = $smtpUser !== '' ? $smtpUser : setting('site_email', 'noreply@' . ($_SERVER['HTTP_HOST'] ?? 'localhost'));
 
     $htmlBody = '<div style="font-family:Segoe UI,Arial,sans-serif;max-width:600px;margin:auto;padding:24px;border:1px solid #e2e8f0;border-radius:12px;">'

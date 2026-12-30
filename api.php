@@ -21,7 +21,7 @@ function render_cart_drawer_html(): string
         $html .= '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--border);">'
             . '<div><strong style="font-size:0.93rem;">' . e($ci['title']) . '</strong>'
             . '<div style="font-size:0.84rem;color:var(--primary);font-weight:700;">' . CURRENCY_SYMBOL . number_format((float)$ci['price'], 2) . '</div></div>'
-            . '<button type="button" class="btn btn-outline btn-sm" onclick="eduverseRemoveFromCart(' . (int)$ci['id'] . ')">Remove</button></div>';
+            . '<button type="button" class="btn btn-outline btn-sm" onclick="eruditionerRemoveFromCart(' . (int)$ci['id'] . ')">Remove</button></div>';
     }
     $html .= '<div style="margin-top:16px;font-weight:700;display:flex;justify-content:space-between;"><span>Subtotal</span><span>' . CURRENCY_SYMBOL . number_format($sub, 2) . '</span></div>';
     return $html;

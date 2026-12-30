@@ -76,7 +76,7 @@ $user = current_user();
                             <?php if ($user && has_purchased_material((int)$user['id'], (int)$mat['id'])): ?>
                                 <a href="<?= e(url_for('download.php?material_id=' . (int)$mat['id'])) ?>" class="btn btn-success btn-sm">⬇ Download Owned</a>
                             <?php else: ?>
-                                <button type="button" class="btn btn-primary btn-sm" onclick="eduverseAddToCart(<?= (int)$mat['id'] ?>, this)">
+                                <button type="button" class="btn btn-primary btn-sm" onclick="eruditionerAddToCart(<?= (int)$mat['id'] ?>, this)">
                                     🛒 Add to Cart
                                 </button>
                             <?php endif; ?>

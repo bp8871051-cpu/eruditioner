@@ -2,7 +2,7 @@
 require_once __DIR__ . '/includes/helpers.php';
 $pageTitle = 'Terms & Conditions and Disclaimer';
 require_once __DIR__ . '/includes/header.php';
-$siteName = setting('site_name', 'EduVerse Academy');
+$siteName = setting('site_name', 'Eruditioner Academy');
 ?>
 <div class="container section" style="max-width:900px;">
     <div class="card" style="padding:32px;" data-reveal>

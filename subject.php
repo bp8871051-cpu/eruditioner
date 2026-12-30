@@ -136,7 +136,7 @@ $materials = db_fetch_all("SELECT * FROM study_materials WHERE subject_id = ? AN
                         <?php if (is_logged_in() && has_purchased_material((int)current_user()['id'], (int)$mat['id'])): ?>
                             <a href="<?= e(url_for('download.php?material_id=' . (int)$mat['id'])) ?>" class="btn btn-success btn-sm">⬇ Download Purchased File</a>
                         <?php else: ?>
-                            <button type="button" class="btn btn-primary btn-sm" onclick="eduverseAddToCart(<?= (int)$mat['id'] ?>, this)">🛒 Add to Cart</button>
+                            <button type="button" class="btn btn-primary btn-sm" onclick="eruditionerAddToCart(<?= (int)$mat['id'] ?>, this)">🛒 Add to Cart</button>
                         <?php endif; ?>
                     <?php else: ?>
                         <a href="<?= e(url_for('download.php?material_id=' . (int)$mat['id'])) ?>" class="btn btn-success btn-sm">⬇ Free Download</a>

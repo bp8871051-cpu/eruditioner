@@ -112,7 +112,7 @@ $stripePubKey = trim(setting('stripe_pub_key', ''));
                             const res = await fetch('<?= e(url_for('api.php?action=razorpay_create_order')) ?>', {
                                 method: 'POST',
                                 headers: {'Content-Type': 'application/json'},
-                                body: JSON.stringify({ csrf_token: window.EDUVERSE_CSRF })
+                                body: JSON.stringify({ csrf_token: window.ERUDITIONER_CSRF })
                             });
                             const orderData = await res.json();
                             if (!orderData.ok) { alert(orderData.error || 'Could not initialize payment'); return; }
@@ -120,7 +120,7 @@ $stripePubKey = trim(setting('stripe_pub_key', ''));
                                 key: <?= json_encode($razorpayKeyId) ?>,
                                 amount: orderData.amount_paise,
                                 currency: <?= json_encode(CURRENCY_CODE) ?>,
-                                name: <?= json_encode(setting('site_name', 'EduVerse Academy')) ?>,
+                                name: <?= json_encode(setting('site_name', 'Eruditioner Academy')) ?>,
                                 description: 'Study Material Purchase',
                                 order_id: orderData.razorpay_order_id,
                                 prefill: {
@@ -133,7 +133,7 @@ $stripePubKey = trim(setting('stripe_pub_key', ''));
                                         method: 'POST',
                                         headers: {'Content-Type': 'application/json'},
                                         body: JSON.stringify({
-                                            csrf_token: window.EDUVERSE_CSRF,
+                                            csrf_token: window.ERUDITIONER_CSRF,
                                             razorpay_payment_id: response.razorpay_payment_id,
                                             razorpay_order_id: response.razorpay_order_id,
                                             razorpay_signature: response.razorpay_signature

@@ -32,7 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             );
             $user = db_fetch_one('SELECT * FROM users WHERE id = ?', [$newId]);
             login_user_session($user);
-            set_flash('success', 'Welcome to ' . setting('site_name', 'EduVerse Academy') . ', ' . $firstName . '!');
+            set_flash('success', 'Welcome to ' . setting('site_name', 'Eruditioner Academy') . ', ' . $firstName . '!');
             header('Location: ' . ($nextUrl !== '' ? $nextUrl : url_for('dashboard.php')));
             exit;
         }

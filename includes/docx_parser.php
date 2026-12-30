@@ -197,7 +197,7 @@ function output_sample_questions_docx(): void
     }
 
     $sampleLines = [
-        'EduVerse Exam Question Upload Template (.docx)',
+        'Eruditioner Academy Exam Question Upload Template (.docx)',
         'Keep the tags like [TYPE: MCQ], Q:, A:, B:, C:, D:, ANS:, KEYWORDS:, MODEL_ANSWER:, EXPLANATION:, MARKS:.',
         'For [TYPE: IMAGE], paste your image directly inside Word right below Q: (or upload image in Admin Panel after import).',
         '',
@@ -266,7 +266,7 @@ function output_sample_questions_docx(): void
     $zip->close();
 
     header('Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document');
-    header('Content-Disposition: attachment; filename="eduverse-exam-questions-template.docx"');
+    header('Content-Disposition: attachment; filename="Eruditioner Academy-exam-questions-template.docx"');
     header('Content-Length: ' . filesize($tmp));
     readfile($tmp);
     @unlink($tmp);

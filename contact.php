@@ -38,7 +38,7 @@ require_once __DIR__ . '/includes/header.php';
         <h1 style="margin-top:0;">Get in Touch</h1>
         <p style="color:var(--text-muted);">
             Have a question about a Java/Python/ML/Maths lesson, study material order, or feedback? Reach us directly using the form below or email
-            <strong><?= e(setting('site_email', 'admin@eduverse-academy.com')) ?></strong>.
+            <strong><?= e(setting('site_email', 'admin@Eruditioner Academy-academy.com')) ?></strong>.
         </p>
 
         <?php if ($sent): ?>

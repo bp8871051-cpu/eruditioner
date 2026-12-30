@@ -21,7 +21,7 @@ if (!is_admin()) {
     <html lang="en" data-theme="aurora">
     <head>
         <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-        <title>Admin Login | <?= e(setting('site_name', 'EduVerse Academy')) ?></title>
+        <title>Admin Login | <?= e(setting('site_name', 'Eruditioner Academy')) ?></title>
         <link rel="stylesheet" href="<?= e(url_for('assets/css/style.css')) ?>">
     </head>
     <body style="display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;">
@@ -33,7 +33,7 @@ if (!is_admin()) {
                 <?= csrf_field() ?>
                 <div class="form-group">
                     <label class="form-label">Admin Email</label>
-                    <input type="email" name="email" class="form-control" required placeholder="admin@eduverse.local">
+                    <input type="email" name="email" class="form-control" required placeholder="admin@Eruditioner Academy.local">
                 </div>
                 <div class="form-group">
                     <label class="form-label">Password</label>

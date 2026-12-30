@@ -2,7 +2,7 @@
 require_once __DIR__ . '/auth.php';
 require_once __DIR__ . '/helpers.php';
 
-$siteName = setting('site_name', 'EduVerse Academy');
+$siteName = setting('site_name', 'Eruditioner Academy');
 $pageTitle = isset($pageTitle) ? $pageTitle . ' | ' . $siteName : $siteName;
 $metaDescription = $metaDescription ?? setting('site_tagline', 'Learn Java, Python, Machine Learning & Maths.');
 $subjectsList = get_active_subjects();
@@ -34,9 +34,9 @@ $adsenseHeadCode = trim(setting('adsense_head_code', ''));
         <?= $adsenseHeadCode . "\n" ?>
     <?php endif; ?>
     <script>
-        window.EDUVERSE_LOGGED_IN = <?= $user ? 'true' : 'false' ?>;
-        window.EDUVERSE_BASE_URL = <?= json_encode(APP_BASE_URL) ?>;
-        window.EDUVERSE_CSRF = <?= json_encode(csrf_token()) ?>;
+        window.ERUDITIONER_LOGGED_IN = <?= $user ? 'true' : 'false' ?>;
+        window.ERUDITIONER_BASE_URL = <?= json_encode(APP_BASE_URL) ?>;
+        window.ERUDITIONER_CSRF = <?= json_encode(csrf_token()) ?>;
     </script>
 </head>
 <body>

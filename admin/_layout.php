@@ -5,7 +5,7 @@ require_once __DIR__ . '/../includes/helpers.php';
 function admin_page_header(string $title): array
 {
     $admin = require_admin();
-    $siteName = setting('site_name', 'EduVerse Academy');
+    $siteName = setting('site_name', 'Eruditioner Academy');
     $cur = basename($_SERVER['PHP_SELF'] ?? 'index.php');
     ?>
 <!DOCTYPE html>

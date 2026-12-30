@@ -7,10 +7,10 @@ $avatarUrl = $adminAvatar !== '' ? url_for('storage/uploads/avatars/' . $adminAv
 ?>
 <div class="container section" style="max-width:900px;">
     <div class="card" style="padding:32px;" data-reveal>
-        <div class="pill-badge">🏫 About <?= e(setting('site_name', 'EduVerse Academy')) ?></div>
+        <div class="pill-badge">🏫 About <?= e(setting('site_name', 'Eruditioner Academy')) ?></div>
         <h1 style="margin-top:0;">Empowering Students with Practical Programming, Machine Learning &amp; Math</h1>
         <p>
-            <strong><?= e(setting('site_name', 'EduVerse Academy')) ?></strong> is an independent educational portal and technical blog dedicated to making complex subjects—including <strong>Java, Python, Machine Learning, and Applied Mathematics</strong>—clear, structured, and accessible to learners worldwide.
+            <strong><?= e(setting('site_name', 'Eruditioner Academy')) ?></strong> is an independent educational portal and technical blog dedicated to making complex subjects—including <strong>Java, Python, Machine Learning, and Applied Mathematics</strong>—clear, structured, and accessible to learners worldwide.
         </p>
         <h3>Our Teaching Methodology</h3>
         <ul>

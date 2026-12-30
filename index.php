@@ -241,7 +241,7 @@ $totalExams = (int)(db_fetch_one("SELECT COUNT(*) c FROM exams WHERE is_active=1
                     <h3 style="margin:0 0 8px;font-size:1.02rem;"><?= e($mat['title']) ?></h3>
                     <p style="color:var(--text-muted);font-size:0.87rem;flex:1;margin:0 0 14px;"><?= e($mat['description']) ?></p>
                     <?php if ($mat['is_paid']): ?>
-                        <button type="button" class="btn btn-primary btn-sm" onclick="eduverseAddToCart(<?= (int)$mat['id'] ?>, this)">
+                        <button type="button" class="btn btn-primary btn-sm" onclick="eruditionerAddToCart(<?= (int)$mat['id'] ?>, this)">
                             🛒 Add to Cart
                         </button>
                     <?php else: ?>

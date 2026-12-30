@@ -155,7 +155,7 @@ admin_page_header('Profile, AdSense & Payment Settings');
         <div class="grid grid-2" style="gap:12px;">
             <div class="form-group">
                 <label class="form-label">Admin Login Email</label>
-                <input type="email" name="login_admin_email" class="form-control" value="<?= e(current_user()['email'] ?? 'admin@eduverse.local') ?>">
+                <input type="email" name="login_admin_email" class="form-control" value="<?= e(current_user()['email'] ?? 'admin@Eruditioner Academy.local') ?>">
             </div>
             <div class="form-group">
                 <label class="form-label">New Admin Password (leave blank to keep current)</label>

@@ -1,19 +1,19 @@
-/* EduVerse Interactive Animations, Light Study Theme Switcher, Copy Code, YouTube Player, Study Notes Gate & Cart */
+/* Eruditioner Academy Interactive Animations, Light Study Theme Switcher, Copy Code, YouTube Player, Study Notes Gate & Cart */
 (function () {
     // 1. Light Study Theme Switcher (aurora | programiz | emerald)
     const validThemes = ['aurora', 'programiz', 'emerald'];
     const themeSelect = document.getElementById('theme-switcher');
-    let savedTheme = localStorage.getItem('eduverse_theme') || 'aurora';
+    let savedTheme = localStorage.getItem('ERUDITIONER_theme') || 'aurora';
     if (!validThemes.includes(savedTheme)) {
         savedTheme = 'aurora';
-        localStorage.setItem('eduverse_theme', savedTheme);
+        localStorage.setItem('ERUDITIONER_theme', savedTheme);
     }
     document.documentElement.setAttribute('data-theme', savedTheme);
     if (themeSelect) {
         themeSelect.value = savedTheme;
         themeSelect.addEventListener('change', function () {
             document.documentElement.setAttribute('data-theme', this.value);
-            localStorage.setItem('eduverse_theme', this.value);
+            localStorage.setItem('ERUDITIONER_theme', this.value);
         });
     }
 
@@ -150,11 +150,11 @@
     const signupNextLink = document.getElementById('signup-gate-next-link');
     document.querySelectorAll('[data-requires-login]').forEach((btn) => {
         btn.addEventListener('click', function (ev) {
-            if (window.EDUVERSE_LOGGED_IN) return;
+            if (window.ERUDITIONER_LOGGED_IN) return;
             ev.preventDefault();
             const target = this.getAttribute('href') || this.getAttribute('data-target-url') || window.location.href;
-            if (loginNextLink) loginNextLink.href = (window.EDUVERSE_BASE_URL || '') + '/login.php?next=' + encodeURIComponent(target);
-            if (signupNextLink) signupNextLink.href = (window.EDUVERSE_BASE_URL || '') + '/login.php?tab=signup&next=' + encodeURIComponent(target);
+            if (loginNextLink) loginNextLink.href = (window.ERUDITIONER_BASE_URL || '') + '/login.php?next=' + encodeURIComponent(target);
+            if (signupNextLink) signupNextLink.href = (window.ERUDITIONER_BASE_URL || '') + '/login.php?tab=signup&next=' + encodeURIComponent(target);
             if (loginModal) loginModal.classList.add('open');
         });
     });
@@ -174,12 +174,12 @@
         btn.addEventListener('click', () => cartDrawer && cartDrawer.classList.remove('open'));
     });
 
-    window.eduverseAddToCart = async function (materialId, btnEl) {
+    window.eruditionerAddToCart = async function (materialId, btnEl) {
         try {
-            const res = await fetch((window.EDUVERSE_BASE_URL || '') + '/api.php?action=cart_add', {
+            const res = await fetch((window.ERUDITIONER_BASE_URL || '') + '/api.php?action=cart_add', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ material_id: materialId, csrf_token: window.EDUVERSE_CSRF || '' })
+                body: JSON.stringify({ material_id: materialId, csrf_token: window.ERUDITIONER_CSRF || '' })
             });
             const data = await res.json();
             if (data.ok) {
@@ -200,12 +200,12 @@
         }
     };
 
-    window.eduverseRemoveFromCart = async function (materialId) {
+    window.eruditionerRemoveFromCart = async function (materialId) {
         try {
-            const res = await fetch((window.EDUVERSE_BASE_URL || '') + '/api.php?action=cart_remove', {
+            const res = await fetch((window.ERUDITIONER_BASE_URL || '') + '/api.php?action=cart_remove', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ material_id: materialId, csrf_token: window.EDUVERSE_CSRF || '' })
+                body: JSON.stringify({ material_id: materialId, csrf_token: window.ERUDITIONER_CSRF || '' })
             });
             const data = await res.json();
             if (data.ok) {

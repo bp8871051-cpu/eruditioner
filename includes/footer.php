@@ -13,8 +13,7 @@ foreach ($cartDrawerItems as $ci) {
         <div class="footer-grid">
             <div>
                 <div class="brand" style="margin-bottom:12px;">
-                    <span class="brand-logo">🎓</span>
-                    <span class="brand-title"><?= e(setting('site_name', 'Eruditioner Academy')) ?></span>
+                    <img src="<?= e(url_for('assets/img/logo.png')) ?>" alt="<?= e(setting('site_name', 'Eruditioner Academy')) ?>" class="brand-logo-img" style="height:clamp(52px, 6vw, 70px);max-width:100%;width:auto;display:block;object-fit:contain;">
                 </div>
                 <p style="color:var(--text-muted);font-size:0.93rem;max-width:340px;">
                     <?= e(setting('site_tagline', 'Structured tutorials, YouTube video lessons, study notes, weekly exam series, and downloadable study materials.')) ?>

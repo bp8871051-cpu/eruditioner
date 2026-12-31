@@ -22,10 +22,17 @@ if (!is_admin()) {
     <head>
         <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
         <title>Admin Login | <?= e(setting('site_name', 'Eruditioner Academy')) ?></title>
+        <link rel="icon" type="image/x-icon" href="<?= e(url_for('favicon.ico')) ?>">
+        <link rel="icon" type="image/png" sizes="32x32" href="<?= e(url_for('assets/img/favicon-32x32.png')) ?>">
+        <link rel="icon" type="image/png" sizes="16x16" href="<?= e(url_for('assets/img/favicon-16x16.png')) ?>">
+        <link rel="apple-touch-icon" sizes="180x180" href="<?= e(url_for('assets/img/apple-touch-icon.png')) ?>">
         <link rel="stylesheet" href="<?= e(url_for('assets/css/style.css')) ?>">
     </head>
     <body style="display:flex;align-items:center;justify-content:center;min-height:100vh;padding:20px;">
         <div class="card" style="max-width:420px;width:100%;padding:30px;">
+            <div style="margin-bottom:14px;">
+                <img src="<?= e(url_for('assets/img/logo.png')) ?>" alt="<?= e(setting('site_name', 'Eruditioner Academy')) ?>" style="height:44px;max-width:100%;width:auto;display:block;object-fit:contain;">
+            </div>
             <div class="pill-badge">⚙ Admin Control Center</div>
             <h2 style="margin-top:0;">Admin Sign In</h2>
             <?php if ($err): ?><div class="alert alert-error"><?= e($err) ?></div><?php endif; ?>

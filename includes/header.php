@@ -26,6 +26,10 @@ $adsenseHeadCode = trim(setting('adsense_head_code', ''));
     <title><?= e($pageTitle) ?></title>
     <meta name="description" content="<?= e($metaDescription) ?>">
     <link rel="canonical" href="<?= e(APP_BASE_URL . ($_SERVER['REQUEST_URI'] ?? '/')) ?>">
+    <link rel="icon" type="image/x-icon" href="<?= e(url_for('favicon.ico')) ?>">
+    <link rel="icon" type="image/png" sizes="32x32" href="<?= e(url_for('assets/img/favicon-32x32.png')) ?>">
+    <link rel="icon" type="image/png" sizes="16x16" href="<?= e(url_for('assets/img/favicon-16x16.png')) ?>">
+    <link rel="apple-touch-icon" sizes="180x180" href="<?= e(url_for('assets/img/apple-touch-icon.png')) ?>">
     <link rel="stylesheet" href="<?= e(url_for('assets/css/style.css')) ?>">
     <?php if ($adsensePubId !== ''): ?>
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=<?= e($adsensePubId) ?>" crossorigin="anonymous"></script>
@@ -43,8 +47,7 @@ $adsenseHeadCode = trim(setting('adsense_head_code', ''));
 <nav class="navbar">
     <div class="container nav-inner">
         <a href="<?= e(url_for('index.php')) ?>" class="brand">
-            <span class="brand-logo">🎓</span>
-            <span class="brand-title"><?= e($siteName) ?></span>
+            <img src="<?= e(url_for('assets/img/logo.png')) ?>" alt="<?= e($siteName) ?>" class="brand-logo-img" style="height:clamp(44px, 5vw, 60px);max-width:100%;width:auto;display:block;object-fit:contain;">
         </a>
 
         <button class="mobile-toggle" id="mobile-nav-toggle" aria-label="Menu">☰</button>

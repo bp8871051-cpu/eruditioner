@@ -14,6 +14,10 @@ function admin_page_header(string $title): array
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= e($title) ?> | Admin - <?= e($siteName) ?></title>
+    <link rel="icon" type="image/x-icon" href="<?= e(url_for('favicon.ico')) ?>">
+    <link rel="icon" type="image/png" sizes="32x32" href="<?= e(url_for('assets/img/favicon-32x32.png')) ?>">
+    <link rel="icon" type="image/png" sizes="16x16" href="<?= e(url_for('assets/img/favicon-16x16.png')) ?>">
+    <link rel="apple-touch-icon" sizes="180x180" href="<?= e(url_for('assets/img/apple-touch-icon.png')) ?>">
     <link rel="stylesheet" href="<?= e(url_for('assets/css/style.css')) ?>">
     <style>
         .admin-shell { display: grid; grid-template-columns: 250px 1fr; min-height: 100vh; }
@@ -51,7 +55,7 @@ function admin_page_header(string $title): array
 <div class="admin-shell">
     <aside class="admin-sidebar">
         <a href="<?= e(url_for('index.php')) ?>" class="brand" style="margin-bottom:14px;">
-            <span class="brand-logo">⚙</span>
+            <img src="<?= e(url_for('assets/img/logo-icon.png')) ?>" alt="<?= e($siteName) ?>" style="height:34px;width:auto;display:block;object-fit:contain;">
             <span>Admin Panel</span>
         </a>
         <a class="admin-nav-link <?= $cur === 'index.php' ? 'active' : '' ?>" href="index.php">📊 Dashboard</a>

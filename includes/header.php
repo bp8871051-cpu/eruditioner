@@ -47,7 +47,7 @@ $adsenseHeadCode = trim(setting('adsense_head_code', ''));
 <nav class="navbar">
     <div class="container nav-inner">
         <a href="<?= e(url_for('index.php')) ?>" class="brand">
-            <img src="<?= e(url_for('assets/img/logo.png')) ?>" alt="<?= e($siteName) ?>" class="brand-logo-img" style="height:clamp(44px, 5vw, 60px);max-width:100%;width:auto;display:block;object-fit:contain;">
+            <img src="<?= e(url_for('assets/img/logo.png')) ?>" alt="<?= e($siteName) ?>" class="brand-logo-img" style="height:clamp(34px, 3.8vw, 46px);max-width:220px;width:auto;display:block;object-fit:contain;">
         </a>
 
         <button class="mobile-toggle" id="mobile-nav-toggle" aria-label="Menu">☰</button>
